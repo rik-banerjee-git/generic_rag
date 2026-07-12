@@ -212,3 +212,15 @@ if uploaded_file is not None:
                 
                 with st.expander("View Fast-Retrieved Context"):
                     st.write(retrieved_context)
+# ------------------------------------------------------
+# 6. Source Code Display
+# ------------------------------------------------------
+st.divider()
+with st.expander("🔍 View Complete Application Source Code"):
+    # Read the current file (app.py) and display it
+    try:
+        with open(__file__, "r", encoding="utf-8") as f:
+            source_code = f.read()
+        st.code(source_code, language="python")
+    except Exception as e:
+        st.error(f"Could not load source code: {e}")
