@@ -1,0 +1,6 @@
+streamlit
+PyMuPDF
+faiss-cpu
+sentence-transformers
+huggingface_hub
+numpy
